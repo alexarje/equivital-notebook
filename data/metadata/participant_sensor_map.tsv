@@ -1,0 +1,17 @@
+participant	sensor_id	identified_as	chest_cm	vest_size	qom_source	ecg_samples	accel_samples	resp_samples	rr_beats	summary_rows	qom_bins
+P01	5022050	Alexander Refsum Jensenius		s6	derived (from accelerometer)	2304256	2304256	230426	12386	600	1801
+P02	5022161	Kari Anne Vadstensvik Bjerkestrand			derived (from accelerometer)	2304256	2304256	230425	15184	600	1801
+P03	5022117		87.0	S4	derived (from accelerometer)	2304256	2304256	230426	15554	600	1801
+P04	3420456	Victoria Johnson	100.0		derived (from accelerometer)	2304256	2304256	230426	16193	600	1801
+P05	3420755		90.0	S4	derived (from accelerometer)	2304256	2304256	230426	11642	600	1801
+P06	5022292			S2	derived (from accelerometer)	2304256	2304256	230426	16707	600	1801
+P07	5022101		100.0	S8	derived (from accelerometer)	2304256	2304256	230426	14692	601	1801
+P08	5022238		110.0	S8	derived (from accelerometer)	2304256	2304256	230426	14768	600	1801
+P09	5022285	Shabari Rao	72.0		derived (from accelerometer)	2304256	2304256	230426	11800	600	1801
+P10	5022060		94.0		derived (from accelerometer)	2304256	2304256	230426	13951	600	1801
+P11	5022006				derived (from accelerometer)	2304256	2304256	230425	13023	600	1801
+P12	5022010			S2	derived (from accelerometer)	2304256	2304256	230425	13494	600	1801
+P13	5022104		95.0	S5	derived (from accelerometer)	2304256	2304256	230426	13212	600	1801
+P14	5022203				derived (from accelerometer)	2304256	2304256	230426	14459	600	1801
+P15	5022207				derived (from accelerometer)	2304256	2304256	230426	12369	600	1801
+P16	5022127				derived (from accelerometer)	2304256	2304256	230426	13966	600	1801

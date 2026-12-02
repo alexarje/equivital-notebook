@@ -1,0 +1,11 @@
+column	description	unit	type
+DateTime	UTC timestamp of the 15 s summary	ISO-8601 UTC	datetime
+SENSOR ID	Equivital sensor serial	-	string
+HR(BPM)	heart rate	beats/min	int
+HRC(%)	heart-rate confidence	percent	int
+BELT OFF	belt-not-worn flag (1 = off)	0/1	int
+LEAD OFF	ECG-lead-off flag (1 = off)	0/1	int
+MOTION	firmware activity class: Stationary / MovingSlowly / MovingFast	category	string
+BODY POSITION	Upright / Supine / Prone / Side / Inverted / Unknown	category	string
+BATTERY(mV)	battery voltage	millivolt	int
+TEMPERATURE	skin/contact temperature	deg C	float

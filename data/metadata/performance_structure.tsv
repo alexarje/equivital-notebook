@@ -1,0 +1,15 @@
+station	floor_from	floor_to	transition_via	location	transition_led_by	leader_participant	notes
+start	-1	-1		Cinema			starting point; kept as a pre-performance baseline
+SS1	-1	5	elevator	Standstill area, left of the elevator	Victoria Johnson	P04	
+SS2	5	5		Lounge area	Shabari Rao	P09	
+SS3	5	5		Ramp	Kari Anne Vadstensvik Bjerkestrand	P02	
+SS4	5	4	stairs	Amphi	Victoria Johnson	P04	
+SS5	4	4		Green artwork	Shabari Rao	P09	
+SS6	4	4		"Cat"	Kari Anne Vadstensvik Bjerkestrand	P02	
+SS7	4	3	escalators	Hanging cloth	Victoria Johnson	P04	the escalator transition where a performer reported balance micro-adjustments continuing while the ground moved
+SS8	3	3		Balcony	Shabari Rao	P09	
+SS9	3	3		Elevator area	Kari Anne Vadstensvik Bjerkestrand	P02	descending from the balcony
+SS10	3	2		Facing the Opera	Victoria Johnson	P04	
+SS11	2	2		Children's books	Shabari Rao	P09	
+SS12	2	1	escalator	Entrance	Kari Anne Vadstensvik Bjerkestrand	P02	
+SS13	1	-1		In front of the cinema	Alexander Refsum Jensenius	P01	final station; cinema segments kept as a post-performance baseline

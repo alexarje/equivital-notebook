@@ -1,0 +1,7 @@
+column	description	unit	type
+DateTime	UTC timestamp, 25.6 Hz	ISO-8601 UTC	datetime
+Breathing	thoracic respiration waveform, 10-bit, range 0-1023	0-1023 (arbitrary)	int
+# Saturation and dropout are undocumented in the sensor export and are not flagged in the data.
+# Samples pinned at 1023 (ceiling) or 0 occur in 10 of 16 participants. Worst cases: P02 has 1733
+# samples at 1023 (0.75%, longest run 1.3 s); P12 has a 2.7 s run at 1023; P15 a 2.7 s run at 0;
+# P06 a 3.0 s run at 0. Treat runs at either rail as missing rather than as waveform.

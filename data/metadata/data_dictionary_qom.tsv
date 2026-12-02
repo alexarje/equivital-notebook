@@ -1,0 +1,5 @@
+column	description	unit	type
+DateTime	UTC timestamp, start of the 5 s bin	ISO-8601 UTC	datetime
+qom_mm_s	quantity of motion = mean speed in the 5 s bin, derived from the 256 Hz chest accelerometer via band-limited integrated QoM (see quantity_of_motion_provenance.md)	mm/s	float
+n_samples	number of accelerometer samples contributing to the bin; 1280 for a complete 5 s bin at 256 Hz	count	int
+edge	'ok' for ordinary bins; 'partial' where the bin is incomplete (the final bin holds 255 samples, since the record is 9000.996 s); 'filter_transient' for the first and last bins, which carry zero-phase filter edge effects. Filter on edge == 'ok' for analysis.		string

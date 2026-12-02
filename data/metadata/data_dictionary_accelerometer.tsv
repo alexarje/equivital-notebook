@@ -1,0 +1,5 @@
+column	description	unit	type
+DateTime	UTC timestamp, 256 Hz	ISO-8601 UTC	datetime
+Vert Accelerometer	vertical-axis acceleration (raw)	counts	int
+Lat Accelerometer	lateral-axis acceleration (raw)	counts	int
+Long Accelerometer	longitudinal-axis acceleration (raw)	counts	int

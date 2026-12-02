@@ -1,0 +1,10 @@
+column	description	unit	type
+DateTime	UTC timestamp, 256 Hz	ISO-8601 UTC	datetime
+Lead 1	ECG lead 1 amplitude	arbitrary (export) units	float
+Lead 2	ECG lead 2 amplitude	arbitrary (export) units	float
+# Amplitude is 10-bit quantised with a step of exactly 1/91 = 0.010989, and the gain differs between
+# participants by up to 4.6x. Full scale is +/-5.626 for most, but only [-1.681, 0.780] for P04 and
+# [-0.901, 0.714] for P13; distinct levels per lead range from 146 (P04) to 1024 (P09, P12). Amplitudes
+# are therefore NOT comparable between participants without per-record normalisation. Up to 21.6% of
+# samples sit exactly on the zero level; this is the quantisation floor, not dropout (runs are <= 43
+# samples). No sample is clipped at the rails.

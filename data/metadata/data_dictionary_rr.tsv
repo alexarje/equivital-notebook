@@ -1,0 +1,3 @@
+column	description	unit	type
+DateTime	UTC timestamp of the detected beat	ISO-8601 UTC	datetime
+Interbeat Interval (MS)	R-R interval to previous beat (0 = not computed)	milliseconds	int

@@ -1,0 +1,18 @@
+property	value
+dataset	Stillness 2025 / Deichman — group standstill performance with Equivital vests
+event	Public standstill/walking performance, Deichman Bjørvika (Oslo main library); 13 standstill stations (SS1–SS13) with walking transitions (see documentation/performance_score.md and metadata/performance_structure.tsv)
+date	2025-10-09 (focused performance window 13:45–16:15 UTC = 15:45–18:15 local, UTC+2)
+participants_worn_at_performance	16
+qom	derived from the 256 Hz accelerometer for all 16 (band-limited integrated QoM, mm/s; see quantity_of_motion_provenance.md)
+device	Equivital EQ02 LifeMonitor (Hidalgo/Equivital) chest-belt sensor + vest
+device_url	https://equivital.com/products/eq02-lifemonitor
+file_ecg	physiology_data/<PNN>/ecg.csv — 2-lead ECG (Lead 1, Lead 2), 256 Hz, arbitrary export units
+file_accelerometer	physiology_data/<PNN>/accelerometer.csv — tri-axial (Vert/Lat/Long), 256 Hz, raw counts
+file_respiration	physiology_data/<PNN>/respiration.csv — thoracic 'Breathing' waveform, 25.6 Hz, arbitrary units
+file_rr	physiology_data/<PNN>/rr.csv — beat-to-beat interbeat interval (ms), one row per detected beat
+file_summary	physiology_data/<PNN>/summary.csv — 1 row / 15 s: HR(bpm), HRC(%), belt/lead-off flags, MOTION state, BODY POSITION, battery(mV), skin TEMPERATURE(C)
+file_qom	quantity_of_motion/<PNN>/qom_5s.csv — derived quantity-of-motion, 5 s bins; columns: DateTime, qom_mm_s (mm/s)
+timezone	UTC in all files
+age	NOT recorded. The device wrote a default age into its own export; that column was removed from the deposited summary files rather than published as though it were data
+quality_flags	use BELT OFF==0 and LEAD OFF==0 (and HRC>=50) to select valid physiology
+coverage_note	all files trimmed to the focused performance window (2025-10-09 13:45–16:15 UTC); pre-performance multi-day setup recordings were removed for privacy and size
