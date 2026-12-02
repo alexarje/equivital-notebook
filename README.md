@@ -42,7 +42,8 @@ setting `FULL_RECORD = True` in the notebook downloads the whole record (429 MB)
 
 ## Files
 
-- `equivital.ipynb` and `mgt-video.ipynb`: the notebooks. It is written by `tools/make_notebook.py`, which is the source to
+- `equivital.ipynb` and `mgt-video.ipynb`: the notebooks. They are written by `tools/make_notebook.py` and
+  `tools/make_mgt_notebook.py`, which are the sources to
   edit; regenerate the notebook after a change.
 - `data/`: the excerpt, under CC BY 4.0, as above.
 - `tools/`: the scripts that make the excerpt and the two notebooks (`make_notebook.py`, `make_mgt_notebook.py`).
