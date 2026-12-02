@@ -1,4 +1,9 @@
-# What a chest sensor records: the Equivital vest
+# Notebooks for Human Measurements
+
+Two notebooks made for the PhD course Human Measurements at the University of Oslo, 3 December 2026.
+Both run in the browser in Colab, with nothing to install.
+
+## What a chest sensor records: the Equivital vest
 
 A Jupyter notebook that opens the five data streams of an Equivital EQ02 LifeMonitor (ECG, beat
 intervals, respiration, acceleration and the device's own 15-second summary), shows what each looks
@@ -6,6 +11,12 @@ like, and puts them on one time line. It was made for the PhD course Human Measu
 University of Oslo, 3 December 2026.
 
 [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/alexarje/equivital-notebook/blob/main/equivital.ipynb)
+
+## Video as data: the Musical Gestures Toolbox
+
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/alexarje/equivital-notebook/blob/main/mgt-video.ipynb)
+
+`mgt-video.ipynb` is a twenty-minute tour of the [Musical Gestures Toolbox for Python](https://github.com/fourMs/MGT-python) on its own example videos: spatial, temporal and spatiotemporal views of motion from the pixels, full-body tracking without markers and the analyses it allows, faces blurred for privacy, sound beside motion, and a cell for your own video. The toolbox installs in the first cell.
 
 ## Run it
 
@@ -31,10 +42,10 @@ setting `FULL_RECORD = True` in the notebook downloads the whole record (429 MB)
 
 ## Files
 
-- `equivital.ipynb`: the notebook. It is written by `tools/make_notebook.py`, which is the source to
+- `equivital.ipynb` and `mgt-video.ipynb`: the notebooks. It is written by `tools/make_notebook.py`, which is the source to
   edit; regenerate the notebook after a change.
 - `data/`: the excerpt, under CC BY 4.0, as above.
-- `tools/`: the two scripts that make the excerpt and the notebook.
+- `tools/`: the scripts that make the excerpt and the two notebooks (`make_notebook.py`, `make_mgt_notebook.py`).
 
 ## Licence
 

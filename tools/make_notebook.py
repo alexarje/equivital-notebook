@@ -292,7 +292,52 @@ plt.show()
 """)
 
 md("""
-## 9. Data, metadata, paradata
+## 9. Skin temperature
+
+The vest also measures the temperature where the belt touches the skin, in steps of 0.1 °C, once
+every 15 seconds in the summary. Skin temperature changes slowly and depends on clothing, the room
+and how tight the belt sits, so it says more about the setting than about the moment. Here it is for
+all sixteen vests over the whole performance, with the walks in grey.
+""")
+
+code("""
+fig, ax = plt.subplots(figsize=(11, 3.5))
+for _, w in segs[segs.kind == "walking"].iterrows():
+    ax.axvspan(w.start, w.end, color="0.88", zorder=0)
+temps = {p: ok(d)["TEMPERATURE"] for p, d in hrs.items()}
+for t in temps.values():
+    ax.plot(t.index, t, lw=0.5, alpha=0.6)
+group = pd.concat([t.resample("1min").mean() for t in temps.values()], axis=1, sort=True).median(axis=1)
+ax.plot(group.index, group, "k", lw=1.5, label="median of the sixteen")
+ax.set_ylabel("skin temperature (°C)"); ax.legend(loc="lower right")
+plt.tight_layout(); plt.show()
+for p, t in temps.items():
+    print(f"P{p:02d}: {t.iloc[0]:.1f} °C at the start, {t.iloc[-1]:.1f} °C at the end")
+""")
+
+md("""
+Does the skin warm while people stand still? A rise within a standstill could be the body, or the
+belt settling, or the room. The way to tell is a control from the same recording: compare the change
+within standstills with the change within walks. Try it below, with the segments from the score.
+""")
+
+code("""
+def change(kind):
+    out = []
+    for _, sgm in segs[segs.kind == kind].iterrows():
+        for t in temps.values():
+            part = t[(t.index >= sgm.start) & (t.index < sgm.end)]
+            if len(part) >= 4:
+                out.append(part.iloc[-1] - part.iloc[0])
+    return pd.Series(out)
+for kind in ["standstill", "walking"]:
+    c = change(kind)
+    print(f"{kind:10s} mean change {c.mean():+.3f} °C (median {c.median():+.1f}) over {len(c)} person-segments")
+print("The sensor reports 0.1 °C steps, so most segments change by 0 or 0.1; the mean shows the drift.")
+""")
+
+md("""
+## 10. Data, metadata, paradata
 
 The record carries more than signals. Metadata describe them: the device, the sampling rates, the
 units, the columns. Paradata describe how the recording happened: the score, the stations, which
@@ -316,6 +361,8 @@ md("""
 - In section 5, how often does the device's motion class agree with the score? Which would you trust?
 - Set `FULL_RECORD = True` and `PERSON = "P04"`, one of the people who led the transitions, and run
   everything again. Does a leader's heart do anything the others' do not?
+- In section 9, is the change in skin temperature during standstills larger than during walks? What else
+  could explain a rise, besides the body?
 - What would you need to know about these people, and about the day, before you could claim anything
   about stillness from these data? Which of it is in the record, and which could never be?
 """)
